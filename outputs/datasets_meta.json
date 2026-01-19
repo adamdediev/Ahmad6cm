@@ -1,0 +1,65 @@
+[
+  {
+    "name": "raw_count",
+    "data_path": "outputs/datasets/raw_count.npz",
+    "format": "sparse_npz",
+    "labels_path": "outputs/datasets/raw_count_labels.npy",
+    "vectorizer_path": "outputs/datasets/raw_count_vectorizer.json"
+  },
+  {
+    "name": "raw_tfidf",
+    "data_path": "outputs/datasets/raw_tfidf.npz",
+    "format": "sparse_npz",
+    "labels_path": "outputs/datasets/raw_tfidf_labels.npy",
+    "vectorizer_path": "outputs/datasets/raw_tfidf_vectorizer.json"
+  },
+  {
+    "name": "raw_w2v",
+    "data_path": "outputs/datasets/raw_w2v.npy",
+    "format": "dense_npy",
+    "labels_path": "outputs/datasets/raw_w2v_labels.npy",
+    "vectorizer_path": "outputs/datasets/raw_w2v_vectorizer.json"
+  },
+  {
+    "name": "stem_count",
+    "data_path": "outputs/datasets/stem_count.npz",
+    "format": "sparse_npz",
+    "labels_path": "outputs/datasets/stem_count_labels.npy",
+    "vectorizer_path": "outputs/datasets/stem_count_vectorizer.json"
+  },
+  {
+    "name": "stem_tfidf",
+    "data_path": "outputs/datasets/stem_tfidf.npz",
+    "format": "sparse_npz",
+    "labels_path": "outputs/datasets/stem_tfidf_labels.npy",
+    "vectorizer_path": "outputs/datasets/stem_tfidf_vectorizer.json"
+  },
+  {
+    "name": "stem_w2v",
+    "data_path": "outputs/datasets/stem_w2v.npy",
+    "format": "dense_npy",
+    "labels_path": "outputs/datasets/stem_w2v_labels.npy",
+    "vectorizer_path": "outputs/datasets/stem_w2v_vectorizer.json"
+  },
+  {
+    "name": "lemma_count",
+    "data_path": "outputs/datasets/lemma_count.npz",
+    "format": "sparse_npz",
+    "labels_path": "outputs/datasets/lemma_count_labels.npy",
+    "vectorizer_path": "outputs/datasets/lemma_count_vectorizer.json"
+  },
+  {
+    "name": "lemma_tfidf",
+    "data_path": "outputs/datasets/lemma_tfidf.npz",
+    "format": "sparse_npz",
+    "labels_path": "outputs/datasets/lemma_tfidf_labels.npy",
+    "vectorizer_path": "outputs/datasets/lemma_tfidf_vectorizer.json"
+  },
+  {
+    "name": "lemma_w2v",
+    "data_path": "outputs/datasets/lemma_w2v.npy",
+    "format": "dense_npy",
+    "labels_path": "outputs/datasets/lemma_w2v_labels.npy",
+    "vectorizer_path": "outputs/datasets/lemma_w2v_vectorizer.json"
+  }
+]

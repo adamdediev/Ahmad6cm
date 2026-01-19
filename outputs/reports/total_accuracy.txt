@@ -1,0 +1,9 @@
+raw_count: 0.9541
+raw_tfidf: 0.9447
+raw_w2v: 0.7949
+stem_count: 0.9510
+stem_tfidf: 0.9452
+stem_w2v: 0.7925
+lemma_count: 0.9520
+lemma_tfidf: 0.9457
+lemma_w2v: 0.8004

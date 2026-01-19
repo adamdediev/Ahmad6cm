@@ -1,0 +1,4 @@
+{
+  "type": "word2vec",
+  "vector_size": 100
+}

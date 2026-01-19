@@ -1,0 +1,4 @@
+{
+  "type": "tfidf",
+  "vocab_size": 8090
+}
